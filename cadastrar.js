@@ -1,4 +1,4 @@
-const API_URL = "https://musicas-backend.vercel.app";
+const API_URL = "http://localhost:3000";
 const botaoCadastrar = document.getElementById("botaoCadastrar");
 
 botaoCadastrar.addEventListener("click", async () => {
